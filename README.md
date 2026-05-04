@@ -1,2 +1,2 @@
-# BMAD_BUIDER
+# BMAD_BUILDER
 Bmad agents
